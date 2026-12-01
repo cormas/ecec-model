@@ -51,10 +51,8 @@ ECECModel class >> screenshotContents [
 
 { #category : 'accessing' }
 ECECModel >> allForagers [
-	| all |
-	all := (self @@ ECECRestrainedForager) copy.
-	all addAll: (self @@ ECECUnrestrainedForager).
-	^ all
+
+	^ (self @@ ECECRestrainedForager) , (self @@ ECECUnrestrainedForager)
 ]
 
 { #category : 'charts' }
