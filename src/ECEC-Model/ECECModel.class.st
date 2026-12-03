@@ -252,8 +252,8 @@ ECECModel >> smallEnvironment [
 { #category : 'control' }
 ECECModel >> step [
 	<control>
-	(self @@ ECECVegetationUnit) do: #step.
-	(self shuffled: self allForagers) do: #step.
+	self askAll: ECECVegetationUnit toDo: #step.
+	self askAll: self allForagers toDo: #step.
 ]
 
 { #category : 'probes' }
